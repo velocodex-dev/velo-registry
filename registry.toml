@@ -1,7 +1,7 @@
 # Official Velocodex package registry.
 # alias = "owner/repo" - `velocodex add <alias>` resolves through this list,
 # and the alias is the dependency name (`import "pkg:<alias>"`).
-
+#ceramic is a ui framework when the velo-ui is just a engine
 [packages]
 archive = "velocodex-dev/velo-archive"
 auth = "velocodex-dev/velo-auth"
@@ -33,3 +33,4 @@ web = "velocodex-dev/velo-web"
 cli = "velocodex-dev/velo-cli"
 velo-gpu="velocodex-dev/velo-gpu"
 velo-ui = "velocodex-dev/velo-ui"
+velo-ceramic="velocodex-dev/velo-ceramic"
